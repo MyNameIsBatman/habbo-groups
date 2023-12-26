@@ -1,9 +1,9 @@
 <script lang="ts">
-    import Button from "components/elements/button.svelte";
+    import Button from "components/elements/Button.svelte";
     import Container from "components/elements/Container.svelte";
     import GroupImage from "components/elements/GroupImage.svelte";
     import Input from "components/elements/Input.svelte";
-    import Footer from "components/static/footer.svelte";
+    import Footer from "components/static/Footer.svelte";
     import Header from "components/static/Header.svelte";
     import { GetServerService, Group, User } from "core";
     import { onMount } from "svelte";
