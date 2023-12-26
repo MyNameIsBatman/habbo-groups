@@ -1,0 +1,19 @@
+{
+    "include": ["src/**/*"],
+    "exclude": ["node_modules/*"],
+    "compilerOptions": {
+        "baseUrl": "./src",
+        "paths": {
+          "core": ["core/index"],
+          "components/*": ["app/components/*"]
+        },
+        "target": "ESNext",
+        "module": "ESNext",
+        "allowJs": true,
+        "moduleResolution": "node",
+        "types": ["svelte", "node"],
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "resolveJsonModule": true
+    }
+  }
